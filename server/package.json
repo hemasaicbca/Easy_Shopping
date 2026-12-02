@@ -1,0 +1,11 @@
+{
+  "name": "easy-shopping-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "dev": "node --env-file=.env --watch server.js",
+    "test": "node --env-file=.env --test test/integration.test.js"
+  }
+}

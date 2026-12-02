@@ -1,0 +1,23 @@
+{
+  "facialMist": {
+    "legacy": "/products/97d7f813a355eb9035aa0ae80a002a5b55c28b5a.png",
+    "url": "https://images.pexels.com/photos/6167873/pexels-photo-6167873.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "source": "https://www.pexels.com/photo/brown-glass-spray-bottle-on-marble-surface-6167873/",
+    "subcategory": "Facial Mists",
+    "alt": "Facial mist spray bottle"
+  },
+  "chronograph": {
+    "legacy": "/products/8e4241399baefbe8f8feffab0fe67682e140e1b1.png",
+    "url": "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "source": "https://www.pexels.com/photo/silver-linked-bracelet-silver-and-black-round-chronograph-watch-190819/",
+    "subcategory": "Chronographs",
+    "alt": "Steel chronograph wristwatch"
+  },
+  "armchair": {
+    "legacy": "/products/1e4b2693cfa361d0b1fd1c854f8168df9dd1861e.png",
+    "url": "https://images.pexels.com/photos/30233116/pexels-photo-30233116.jpeg?auto=compress&cs=tinysrgb&w=800",
+    "source": "https://www.pexels.com/photo/vintage-wooden-armchair-with-upholstered-cushion-30233116/",
+    "subcategory": "Wooden Armchairs",
+    "alt": "Upholstered wooden armchair"
+  }
+}

@@ -2,21 +2,43 @@
   "name": "easy_shopping",
   "version": "0.1.0",
   "private": true,
+  "proxy": "http://localhost:5000",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.21.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "google-auth-library": "^11.3.4",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.68.0",
+    "mongoose": "^9.11.4",
+    "nodemailer": "^10.6.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-scripts": "5.0.1",
+    "react-router-dom": "^7.18.5",
+    "recharts": "^3.10.1",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "dev": "react-scripts start",
+    "server": "node --env-file=server/.env server/server.js",
+    "test:server": "node --env-file=server/.env --test server/test/integration.test.js",
+    "test:e2e": "npm run test:browser",
+    "test:qa": "npm run test:server",
+    "build": "react-scripts --disable-warning=DEP0176 build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "migrate": "node --env-file=server/.env server/migrate.js",
+    "seed:catalogue": "node --env-file=server/.env server/seed-catalogue.js",
+    "test:browser": "node --env-file=server/.env --test server/test/browser.test.js"
   },
   "eslintConfig": {
     "extends": [
@@ -35,5 +57,13 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1",
+    "react-scripts": "5.0.1",
+    "smtp-server": "^3.21.7"
+  },
+  "engines": {
+    "node": ">=22.12"
   }
 }
